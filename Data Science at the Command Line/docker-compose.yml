@@ -6,4 +6,3 @@ services:
     working_dir: /home/dst/book
     stdin_open: true
     tty: true
-    command: bash
