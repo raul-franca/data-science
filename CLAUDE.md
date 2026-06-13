@@ -29,13 +29,9 @@ Exercícios práticos baseados em [Data Science at the Command Line, 2ª ed.](ht
 
 ```bash
 # Subir container interativo com o projeto montado
-docker-compose run --rm dsatcl
-
-# Ou manualmente
-docker run -it --rm \
-  -v "$(pwd)":/home/dst/book \
-  -w /home/dst/book \
-  datasciencetoolbox/dsatcl2e
+# Usar "docker compose" (com espaço) — o docker-compose do Homebrew é incompatível com o Docker Desktop
+cd "Data Science at the Command Line"
+docker compose run --rm dsatcl
 ```
 
 **macOS local (ferramentas parciais):**
