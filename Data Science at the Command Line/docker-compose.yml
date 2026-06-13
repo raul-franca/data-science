@@ -1,0 +1,11 @@
+services:
+  dsatcl:
+    image: datasciencetoolbox/dsatcl2e:latest
+    container_name: dsatcl
+    volumes:
+      - .:/home/dst/book
+    working_dir: /home/dst/book
+    stdin_open: true
+    tty: true
+    # Mantém o container vivo para uso interativo
+    command: bash
