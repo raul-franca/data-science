@@ -28,11 +28,11 @@ Exercícios práticos baseados em [Data Science at the Command Line, 2ª ed.](ht
 **Recomendado:** Docker com a imagem oficial, que inclui bash, Python, R, jq, csvkit, xsv, parallel, curl, awk e muito mais.
 
 ```bash
-# Subir container interativo com o projeto montado
-# Usar "docker compose" (com espaço) — o docker-compose do Homebrew é incompatível com o Docker Desktop
 cd "Data Science at the Command Line"
 docker compose run --rm dsatcl
 ```
+
+> **Atenção:** usar `docker compose` (com espaço), não `docker-compose`. O `docker-compose` instalado via Homebrew (v5.x) exige API Docker 1.53+, incompatível com o Docker Desktop 4.22 que suporta até 1.43.
 
 **macOS local (ferramentas parciais):**
 ```bash
