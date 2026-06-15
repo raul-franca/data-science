@@ -25,7 +25,7 @@ Exercícios práticos baseados em [Data Science at the Command Line, 2ª ed.](ht
 
 ## Ambiente
 
-**Recomendado:** Docker com a imagem oficial, que inclui bash, Python, R, jq, csvkit, xsv, parallel, curl, awk e muito mais.
+**Recomendado:** Docker com a imagem oficial, que inclui Python 3.9, R, jq, csvkit (`csvcut`, `csvstat`…), xsv, parallel, curl, awk e muito mais. O shell padrão do container é `zsh`.
 
 ```bash
 cd "Data Science at the Command Line"
